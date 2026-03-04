@@ -1,0 +1,40 @@
+[debug] Created transactional ClassFileManager with tempDir = C:\Users\Arthur\Desktop\Projects\Facultate\Tema1_PP\t1_v2\target\scala-3.0.2\test-classes.bak
+[debug] About to delete class files:
+[debug] We backup class files:
+[debug] Created transactional ClassFileManager with tempDir = C:\Users\Arthur\Desktop\Projects\Facultate\Tema1_PP\t1_v2\target\scala-3.0.2\test-classes.bak
+[debug] About to delete class files:
+[debug] We backup class files:
+[debug] Registering generated classes:
+[debug] 	TestRegression.class
+[debug] 	PropertiesDataset$$anon$1.class
+[debug] 	PropertiesMatrix$PropertiesMap$.class
+[debug] 	PropertiesDataset$.class
+[debug] 	PropertiesMatrix$PropertiesMultiply$.class
+[debug] 	PropertiesMatrix$PropertiesTranspose$.class
+[debug] 	PropertiesMatrix$MatrixGenProperty.class
+[debug] 	PropertiesMatrix.class
+[debug] 	PropertiesDataset$PropertiesReadCSV$.class
+[debug] 	PropertiesDataset.class
+[debug] 	PropertiesMatrix$PropertiesMinus$.class
+[debug] 	PropertiesDataset$DatasetGenProperty.class
+[debug] 	PropertiesMatrix$PropertiesColConcat$.class
+[debug] 	PropertiesDataset$PropertiesSplit$.class
+[debug] 	PropertiesMatrix$.class
+[debug] 	PropertiesDataset$PropertiesSelectColumns$.class
+[debug] 	TestRegression.tasty
+[debug] 	PropertiesDataset$$anon$1.tasty
+[debug] 	PropertiesMatrix$PropertiesMap$.tasty
+[debug] 	PropertiesDataset$.tasty
+[debug] 	PropertiesMatrix$PropertiesMultiply$.tasty
+[debug] 	PropertiesMatrix$PropertiesTranspose$.tasty
+[debug] 	PropertiesMatrix$MatrixGenProperty.tasty
+[debug] 	PropertiesMatrix.tasty
+[debug] 	PropertiesDataset$PropertiesReadCSV$.tasty
+[debug] 	PropertiesDataset.tasty
+[debug] 	PropertiesMatrix$PropertiesMinus$.tasty
+[debug] 	PropertiesDataset$DatasetGenProperty.tasty
+[debug] 	PropertiesMatrix$PropertiesColConcat$.tasty
+[debug] 	PropertiesDataset$PropertiesSplit$.tasty
+[debug] 	PropertiesMatrix$.tasty
+[debug] 	PropertiesDataset$PropertiesSelectColumns$.tasty
+[debug] Removing the temporary directory used for backing up class files: C:\Users\Arthur\Desktop\Projects\Facultate\Tema1_PP\t1_v2\target\scala-3.0.2\test-classes.bak

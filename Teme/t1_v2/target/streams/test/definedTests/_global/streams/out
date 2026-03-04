@@ -1,0 +1,2 @@
+[debug] Subclass fingerprints: List((org.scalacheck.Properties,false,org.scalacheck.ScalaCheckFramework$$anon$1@3bcc8875), (org.scalacheck.Prop,false,org.scalacheck.ScalaCheckFramework$$anon$1@12d22e50), (org.scalacheck.Properties,true,org.scalacheck.ScalaCheckFramework$$anon$1@22106753), (org.scalacheck.Prop,true,org.scalacheck.ScalaCheckFramework$$anon$1@51902766), (munit.Suite,false,CustomFingerprint{suite='munit.Suite'}), (munit.Suite,true,munit.Framework$$anon$1@e408201))
+[debug] Annotation fingerprints: List()

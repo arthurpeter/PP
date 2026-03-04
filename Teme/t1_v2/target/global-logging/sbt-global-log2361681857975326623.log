@@ -1,0 +1,10 @@
+[debug] > Exec(test, None, None)
+[debug] Evaluating tasks: Test / test
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[info] compiling 3 Scala sources to C:\Users\Arthur\Desktop\Projects\Facultate\Tema1_PP\t1_v2\target\scala-3.0.2\classes ...
+[info] done compiling
+[info] compiling 3 Scala sources to C:\Users\Arthur\Desktop\Projects\Facultate\Tema1_PP\t1_v2\target\scala-3.0.2\test-classes ...
+[info] done compiling
+[info] Passed: Total 10, Failed 0, Errors 0, Passed 10
+[success] Total time: 162 s (02:42), completed 5 apr. 2024, 17:23:27
+[debug] > Exec(idea-shell, None, None)
